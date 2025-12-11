@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter Sticker</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding-top: 50px;
+    }
+    #number {
+      font-size: 70px;
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 5px;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    #inc { background: #28a745; }
+    #dec { background: #007bff; }
+    #reset { background: #dc3545; }
+
+    #sticker {
+      font-size: 50px;
+      margin-top: 10px;
+      height: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="sticker"></div>
+
+  <h1 id="number">0</h1>
+
+  <button id="inc">Increment</button>
+  <button id="dec">Decrement</button>
+  <button id="reset">Reset</button>
+
+  <script src="assign.js"></script>
+
+</body>
+</html>
